@@ -1,0 +1,21 @@
+[
+  {
+    "guid": "46863e4a-e2cb-4063-84ab-dc7afed43029",
+    "versions": [
+      {
+        "version": "0.7.0.0",
+        "changelog": "0.7.0: pre-renders the image sizes the app asks for (new items at once, all items nightly, task StealthFin: Bilder vorberechnen).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/StealthFin/jellyfin-repo/releases/download/v0.7.0.0/StealthFin_0.7.0.0.zip",
+        "checksum": "094e20da7ece43857b3b0bc12c6ef043",
+        "timestamp": "2026-12-07T20:41:58Z"
+      }
+    ],
+    "name": "StealthFin",
+    "description": "Server side of the StealthFin app: app settings, notification choices, push devices.",
+    "overview": "Server side of the StealthFin app",
+    "owner": "StealthFin",
+    "category": "General",
+    "imageUrl": "https://raw.githubusercontent.com/StealthFin/jellyfin-repo/main/stealthfin.png"
+  }
+]
