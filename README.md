@@ -11,4 +11,4 @@ https://raw.githubusercontent.com/StealthFin/jellyfin-repo/main/manifest.json
 Then install **StealthFin** from the catalog and restart Jellyfin.
 
 The plugin zips are attached to the [releases](https://github.com/StealthFin/jellyfin-repo/releases).
-Licence of the plugin: MPL-2.0.
+Copyright (c) StealthFin. All rights reserved; licence terms to follow.
