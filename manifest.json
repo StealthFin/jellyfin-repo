@@ -17,5 +17,23 @@
     "owner": "StealthFin",
     "category": "General",
     "imageUrl": "https://raw.githubusercontent.com/StealthFin/jellyfin-repo/main/stealthfin.png"
+  },
+  {
+    "guid": "5e7a1f3c-9b2d-4c61-8f0e-2d4b6a9c3e71",
+    "versions": [
+      {
+        "version": "0.1.0.0",
+        "changelog": "0.1.0 (beta): up to five profiles per account, each with its own watched state.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/StealthFin/jellyfin-repo/releases/download/stealthprofiles-v0.1.0.0/StealthProfiles_0.1.0.0.zip",
+        "checksum": "0a31de1aa924752b92e9a06edf31da39",
+        "timestamp": "2026-12-08T21:59:30Z"
+      }
+    ],
+    "name": "StealthProfiles",
+    "description": "Beta. Up to five extra profiles per Jellyfin account, each with its own watched state, resume points, favourites and Next Up. Made for the StealthFin app.",
+    "overview": "Beta: profiles per account for the StealthFin app",
+    "owner": "StealthFin",
+    "category": "General"
   }
 ]
