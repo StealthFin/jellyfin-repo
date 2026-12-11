@@ -3,6 +3,14 @@
     "guid": "46863e4a-e2cb-4063-84ab-dc7afed43029",
     "versions": [
       {
+        "version": "0.8.0.0",
+        "changelog": "0.8.0: route v1/library/video-ranges gives the dynamic range (SDR, HDR10, HDR10+, HLG, Dolby Vision; out-of-spec Dolby Vision as its base layer) of the films and episodes of a library, for the app's library filter. 0.7.0.1: licensed under AGPL-3.0-or-later, source at github.com/StealthFin/jellyfin-plugin-stealthfin. 0.7.0: pre-renders the image sizes the app asks for (new items at once, all items nightly, task StealthFin: Bilder vorberechnen).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/StealthFin/jellyfin-repo/releases/download/v0.8.0.0/StealthFin_0.8.0.0.zip",
+        "checksum": "8ff273d1563eef4ae42ef0f71282ea2d",
+        "timestamp": "2026-12-11T13:09:35Z"
+      },
+      {
         "version": "0.7.0.1",
         "changelog": "0.7.0.1: licensed under AGPL-3.0-or-later, source at github.com/StealthFin/jellyfin-plugin-stealthfin. 0.7.0: pre-renders the image sizes the app asks for (new items at once, all items nightly, task StealthFin: Bilder vorberechnen).",
         "targetAbi": "12.0.0.0",
