@@ -3,6 +3,14 @@
     "guid": "46863e4a-e2cb-4063-84ab-dc7afed43029",
     "versions": [
       {
+        "version": "0.10.0.0",
+        "changelog": "0.10.0: image pre-rendering may run up to half the logical cores in parallel (default stays 1); new app setting pauseRewindTime (jump back after a pause). 0.9.0: pre-renders exactly the image sizes the new app asks for (Primary 128-640, Thumb 192-704, Backdrop 256-1920 px wide, maxWidth only, quality 90; no logos; sizes at or above the original width are skipped). 0.8.2: new app settings tvPosterStoreMaxMB (image store limit of the TV rows) and recentlyReleasedMaxDays (day limit for the Recently released rows, default 90), both lockable. 0.8.0: route v1/library/video-ranges gives the dynamic range (SDR, HDR10, HDR10+, HLG, Dolby Vision; out-of-spec Dolby Vision as its base layer) of the films and episodes of a library, for the app's library filter. 0.7.0.1: licensed under AGPL-3.0-or-later, source at github.com/StealthFin/jellyfin-plugin-stealthfin. 0.7.0: pre-renders the image sizes the app asks for (new items at once, all items nightly, task StealthFin: Bilder vorberechnen).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/StealthFin/jellyfin-repo/releases/download/v0.10.0.0/StealthFin_0.10.0.0.zip",
+        "checksum": "a1d350f0d745335f6ec7c540ecc1911e",
+        "timestamp": "2026-12-20T23:12:01Z"
+      },
+      {
         "version": "0.9.0.0",
         "changelog": "0.9.0: pre-renders exactly the image sizes the new app asks for (Primary 128-640, Thumb 192-704, Backdrop 256-1920 px wide, maxWidth only, quality 90; no logos; sizes at or above the original width are skipped). 0.8.2: new app settings tvPosterStoreMaxMB (image store limit of the TV rows) and recentlyReleasedMaxDays (day limit for the Recently released rows, default 90), both lockable. 0.8.0: route v1/library/video-ranges gives the dynamic range (SDR, HDR10, HDR10+, HLG, Dolby Vision; out-of-spec Dolby Vision as its base layer) of the films and episodes of a library, for the app's library filter. 0.7.0.1: licensed under AGPL-3.0-or-later, source at github.com/StealthFin/jellyfin-plugin-stealthfin. 0.7.0: pre-renders the image sizes the app asks for (new items at once, all items nightly, task StealthFin: Bilder vorberechnen).",
         "targetAbi": "12.0.0.0",
