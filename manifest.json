@@ -3,6 +3,14 @@
     "guid": "46863e4a-e2cb-4063-84ab-dc7afed43029",
     "versions": [
       {
+        "version": "0.15.0.0",
+        "changelog": "0.15.0: new app setting detailPoster (poster on detail pages, default off), lockable. 0.14.0: new app setting episodeImage (picture for episodes: series or episode), lockable. 0.13.0: removed everything the new app does not read (notifications and push, video-ranges, language lists, Seerr fields, old dashboard settings). 0.12.0: Recently released rows show the newest N titles (row field Limit). 0.11.0: libraryPlayHidden. 0.10.0: parallel image pre-rendering, pauseRewindTime. 0.9.0: pre-renders exactly the image sizes the new app asks for. 0.7.0.1: licensed under AGPL-3.0-or-later, source at github.com/StealthFin/jellyfin-plugin-stealthfin.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/StealthFin/jellyfin-repo/releases/download/v0.15.0.0/StealthFin_0.15.0.0.zip",
+        "checksum": "fe6b918857d5ab8b24009b05b824d807",
+        "timestamp": "2026-12-21T21:17:30Z"
+      },
+      {
         "version": "0.14.0.0",
         "changelog": "0.14.0: new app setting episodeImage (picture for episodes: series or episode), lockable. 0.13.0: removed everything the new app does not read (notifications and push, video-ranges, language lists, Seerr fields, old dashboard settings). 0.12.0: Recently released rows show the newest N titles (row field Limit). 0.11.0: libraryPlayHidden. 0.10.0: parallel image pre-rendering, pauseRewindTime. 0.9.0: pre-renders exactly the image sizes the new app asks for. 0.7.0.1: licensed under AGPL-3.0-or-later, source at github.com/StealthFin/jellyfin-plugin-stealthfin.",
         "targetAbi": "12.0.0.0",
